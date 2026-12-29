@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="144" height="144" rx="34" fill="#0b1220" />
+  <path d="M38 118V42h12v64h38v12H38Z" fill="#f8fafc" />
+  <path d="m82 42 21 55 21-55h13l-28 76H97L69 42h13Z" fill="url(#accent)" />
+</svg>
